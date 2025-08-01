@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header></header>
+    <div class="navbar">
+      <div class="navbar-container">
+        <div class="logo-box">
+          <a href="#" class="navbar-logo">
+            <div class="navbar-logo">
+  <img src="img/logo-white.png" class="logo-white" alt="Logo">
+  <img src="img/logo.png" class="logo-black" alt="Logo">
+</div>
+          </a>
+        </div>
+        <nav class="navbar-menu">
+          <ul class="navbar-links">
+            <li class="dropdown">
+              <a href="#"
+                >Home
+                <span class="arrow"><i class="ri-arrow-down-s-line"></i></span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Home Main</a></li>
+                <li><a href="#">AI Solution</a></li>
+                <li><a href="#">Cyber Security</a></li>
+                <li><a href="#">IT Solutions</a></li>
+                <li><a href="#">Software Company</a></li>
+                <li><a href="#">IT Agency</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#"
+                >Pages
+                <span class="arrow"><i class="ri-arrow-down-s-line"></i></span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">About</a></li>
+                <li><a href="#">Our Team</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Project</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">Request Demo</a></li>
+                <li><a href="#">Pricing</a></li>
+                <li><a href="#">Testimonials</a></li>
+                <li><a href="#">Why Chosse Us</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#"
+                >Career
+                <span class="arrow"><i class="ri-arrow-down-s-line"></i></span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Jobs</a></li>
+                <li><a href="#">Job Info</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#"
+                >Blog
+                <span class="arrow"><i class="ri-arrow-down-s-line"></i></span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Blog List</a></li>
+                <li><a href="#">Blog Grid</a></li>
+                <li><a href="#">Blog Sidebar</a></li>
+                <li><a href="#">Blog Article</a></li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="#"
+                >Extra
+                <span class="arrow"><i class="ri-arrow-down-s-line"></i></span
+              ></a>
+              <ul class="dropdown-menu">
+                <li><a href="#">Login</a></li>
+                <li><a href="#">Register</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Privacy Policy</a></li>
+                <li><a href="#">Comming Soon</a></li>
+                <li><a href="#">Error 404</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+        <div class="navbar-actions">
+          <button class="search-btn" id="searchBtn">
+            <i class="ri-search-line"></i>
+          </button>
+          <a href="#" class="contact-btn">Contact Us</a>
+          <button class="menu-toggle" id="menuToggle">
+            <span class="menu-icon"></span>
+          </button>
+        </div>
+      </div>
+    </div>
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <a href="#" class="navbar-logo">
+          <img src="img/logo-white.png" alt="Techwix Logo" />
+        </a>
+        <button class="close-sidebar" id="closeSidebar">
+          <i class="ri-close-line"></i>
+        </button>
+      </div>
+      <ul class="sidebar-links">
+        <li class="sidebar-dropdown">
+          <button class="sidebar-link" data-toggle="home">
+            Home
+            <span class="toggle-icon" id="homeToggle"
+              ><i class="ri-add-line"></i
+            ></span>
+          </button>
+          <ul class="sidebar-dropdown-menu" id="homeMenu">
+            <li><a href="#">Home Main</a></li>
+            <li><a href="#">AI Solution</a></li>
+            <li><a href="#">Cyber Security</a></li>
+            <li><a href="#">IT Solutions</a></li>
+            <li><a href="#">Software Company</a></li>
+            <li><a href="#">IT Agency</a></li>
+          </ul>
+        </li>
+        <li class="sidebar-dropdown">
+          <button class="sidebar-link" data-toggle="pages">
+            Pages <span class="toggle-icon"><i class="ri-add-line"></i></span>
+          </button>
+          <ul
+            class="sidebar-dropdown-menu"
+            id="pagesMenu"
+            style="display: none"
+          >
+            <li><a href="#">About</a></li>
+            <li><a href="#">Our Team</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <li><a href="#">Project</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Request Demo</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Why Chosse Us</a></li>
+          </ul>
+        </li>
+        <li class="sidebar-dropdown">
+          <button class="sidebar-link" data-toggle="career">
+            Career <span class="toggle-icon"><i class="ri-add-line"></i></span>
+          </button>
+          <ul
+            class="sidebar-dropdown-menu"
+            id="careerMenu"
+            style="display: none"
+          >
+            <li><a href="#">Jobs</a></li>
+            <li><a href="#">Job Info</a></li>
+          </ul>
+        </li>
+        <li class="sidebar-dropdown">
+          <button class="sidebar-link" data-toggle="blog">
+            Blog <span class="toggle-icon"><i class="ri-add-line"></i></span>
+          </button>
+          <ul class="sidebar-dropdown-menu" id="blogMenu" style="display: none">
+            <li><a href="#">Blog List</a></li>
+            <li><a href="#">Blog Grid</a></li>
+            <li><a href="#">Blog Sidebar</a></li>
+            <li><a href="#">Blog Article</a></li>
+          </ul>
+        </li>
+        <li class="sidebar-dropdown">
+          <button class="sidebar-link" data-toggle="extra">
+            Extra <span class="toggle-icon"><i class="ri-add-line"></i></span>
+          </button>
+          <ul
+            class="sidebar-dropdown-menu"
+            id="extraMenu"
+            style="display: none"
+          >
+            <li><a href="#">Login</a></li>
+            <li><a href="#">Register</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Comming Soon</a></li>
+            <li><a href="#">Error 404</a></li>
+          </ul>
+        </li>
+      </ul>
+    </aside>
+    <div class="search-overlay" id="searchOverlay">
+      <button class="close-search" id="closeSearch">
+        <i class="ri-close-line"></i>
+      </button>
+      <form class="search-form">
+        <input type="text" placeholder="Search" />
+        <button type="submit">SEARCH</button>
+      </form>
+    </div>
+    <div class="hero-container">
+      <p>Our showcases</p>
+      <h1>Techwix - Technology IT Solutions Drupal 10 Theme</h1>
+    </div>
+
+    <section class="pages">
+      <div class="showcase-section">
+        <h2 class="showcase-title">Unique Home Page</h2>
+        <div class="showcase-cards">
+          <div class="showcase-card">
+            <img src="img/1.jpg" alt="Home Main" />
+            <button class="showcase-btn">Home Main</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/2.jpg" alt="AI Solutions" />
+            <button class="showcase-btn">AI Solutions</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/3.jpg" alt="Cyber Security" />
+            <button class="showcase-btn">Cyber Security</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/4.jpg" alt="IT Solutions" />
+            <button class="showcase-btn">IT Solutions</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/5.jpg" alt="Software Company" />
+            <button class="showcase-btn">Software Company</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/h-6 (1).jpg" alt="Software Company" />
+            <button class="showcase-btn">IT Agency</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pages pag">
+      <div class="showcase-section">
+        <h2 class="showcase-title">Stunning Inner pages</h2>
+        <div class="showcase-cards">
+          <div class="showcase-card">
+            <img src="img/6.jpg" alt="Home Main" />
+            <button class="showcase-btn">About Us</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/7.jpg" alt="AI Solutions" />
+            <button class="showcase-btn">Our Team</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/8.jpg" alt="Cyber Security" />
+            <button class="showcase-btn">Our Services</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/9.jpg" alt="IT Solutions" />
+            <button class="showcase-btn">Choose Us</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/10.jpg" alt="Software Company" />
+            <button class="showcase-btn">Testimonial</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/11.jpg" alt="Software Company" />
+            <button class="showcase-btn">Pricing</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/12.jpg" alt="IT Solutions" />
+            <button class="showcase-btn">Blog Grid</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/13.jpg" alt="Software Company" />
+            <button class="showcase-btn">Blog Details</button>
+          </div>
+          <div class="showcase-card">
+            <img src="img/14.jpg" alt="Software Company" />
+            <button class="showcase-btn">Contact</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container">
+        <p class="section-subtitle">OUR FEATURES</p>
+        <h2 class="section-title">Stunning Features</h2>
+        <div class="features-grid">
+          <div class="box">
+            <img src="img/sass.png" alt="Sass" />
+            <h3>Built With Sass</h3>
+          </div>
+          <div class="box">
+            <img src="img/bootstrap.png" alt="Bootstrap" />
+            <h3>Built On Bootstrap(5.X)</h3>
+          </div>
+          <div class="box">
+            <img src="img/slick.png" alt="Slick Slider" />
+            <h3>Slick Slider</h3>
+          </div>
+          <div class="box">
+            <img src="img/magnific.png" alt="Magnific Popup" />
+            <h3>Magnific Popup</h3>
+          </div>
+          <div class="box">
+            <img src="img/w3c.png" alt="Valid Code" />
+            <h3>Valid HTML5 & CSS3 Code</h3>
+          </div>
+          <div class="box">
+            <img src="img/retina.png" alt="Clean Code" />
+            <h3>Clean And Professional Codes</h3>
+          </div>
+          <div class="box">
+            <img src="img/reponsive.png" alt="Sass" />
+            <h3>Fully Responsive Layouts</h3>
+          </div>
+          <div class="box">
+            <img src="img/font.png" alt="Bootstrap" />
+            <h3>Free Google font and Icon Used</h3>
+          </div>
+          <div class="box">
+            <img src="img/browser.png" alt="Slick Slider" />
+            <h3>Browser Compatibility</h3>
+          </div>
+          <div class="box">
+            <img src="img/wrench.png" alt="Magnific Popup" />
+            <h3>Easy to customize</h3>
+          </div>
+          <div class="box">
+            <img src="img/retina (1).png" alt="Valid Code" />
+            <h3>Retina Ready</h3>
+          </div>
+          <div class="box">
+            <img src="img/developer.png" alt="Clean Code" />
+            <h3>Developer Friendly</h3>
+          </div>
+          <div class="box">
+            <img src="img/support.png" alt="Magnific Popup" />
+            <h3>Quick Support</h3>
+          </div>
+          <div class="box">
+            <img src="img/thumbs.png" alt="Valid Code" />
+            <h3>Free Lifetime Updates</h3>
+          </div>
+          <div class="box">
+            <img src="img/document.png" alt="Clean Code" />
+            <h3>Well documented</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="puchase">
+      <h1>Purchase the Techwix Template now!</h1>
+      <p>
+        More than 5000+ satisfying clients can’t be wrong, are you interested?
+      </p>
+      <a href="#" class="puchase-btn">Purchase Now!</a>
+    </div>
+
+      <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-section about">
+        <img src="img/logo-white.png" alt="Techwix Logo">
+        <p>Accelerate innovation with world-class tech teams. We’ll match you to an entire remote team of incredible freelance talent.</p>
+        <div class="social-icons">
+          <a href="#"><i class="ri-facebook-fill"></i></a>
+          <a href="#"><i class="ri-twitter-fill"></i></a>
+          <a href="#"><i class="ri-linkedin-fill"></i></a>
+        </div>
+      </div>
+      <div class="footer-section links">
+        <h3>Useful Links</h3>
+        <ul>
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">About Company</a></li>
+          <li><a href="#">Payment Gateway</a></li>
+          <li><a href="#">Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-section services">
+        <h3>Our Services</h3>
+        <ul>
+          <li><a href="#">Data Security</a></li>
+          <li><a href="#">IT Management</a></li>
+          <li><a href="#">Outsourcing</a></li>
+          <li><a href="#">Networking</a></li>
+        </ul>
+      </div>
+      <div class="footer-section contact">
+        <h3>Contact Information</h3>
+        <p><i class="fas fa-phone-alt"></i> +91 458 654 528</p>
+        <p><i class="fas fa-envelope"></i> info@example.com</p>
+        <p><i class="fas fa-map-marker-alt"></i> 60 East 65th Street, NY</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© Copyrights 2024 Techwix. All rights reserved.</p>
+    </div>
+  </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
